@@ -102,12 +102,12 @@ figure.plane figcaption{font:400 .875rem/1.5 var(--sans);color:var(--slate);padd
 .timeline span{color:var(--slate)}
 
 /* Projects */
-.feature-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.feature-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
 .feature{display:flex;flex-direction:column;background:var(--white);border:1px solid var(--mist);border-radius:14px;overflow:hidden;text-decoration:none;color:var(--ink);transition:border-color .15s,transform .15s}
 .feature:hover{border-color:var(--jade);transform:translateY(-2px);color:var(--ink)}
 .feature .thumb{aspect-ratio:1200/630;background:var(--jade-soft) center/cover no-repeat;border-bottom:1px solid var(--mist)}
 .feature .body{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1}
-.feature h3{font-size:1.3rem;font-weight:600;margin-bottom:8px}
+.feature h3{font-size:1.2rem;font-weight:600;margin-bottom:8px}
 .feature p{font-size:1rem;color:var(--slate);margin-bottom:16px}
 .feature .meta{margin-top:auto;display:flex;flex-wrap:wrap;gap:6px}
 .chip{font:500 .8125rem/1 var(--sans);border:1px solid var(--mist);color:var(--slate);padding:6px 10px;border-radius:999px}
@@ -177,6 +177,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
   .facts div:nth-child(3){padding-left:0;border-left:0}
   .facts div:nth-child(n+3){border-top:1px solid var(--mist)}
   .prog{grid-template-columns:1fr 1fr}
+  .feature-grid{grid-template-columns:1fr 1fr}
   .prog article:not(:nth-child(3n+1)){padding-left:0;border-left:0}
   .prog article:nth-child(2n){padding-left:22px;border-left:1px solid var(--mist)}
   .brand span{display:none}
@@ -313,11 +314,20 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
   <div class="wrap">
     <div class="panel-head">
       <h2>Projects</h2>
-      <p>Open, interactive work you can explore in the browser, followed by the research programmes I lead or contribute to.</p>
+      <p>Open work you can explore in the browser or download and rerun, followed by the research programmes I lead or contribute to.</p>
     </div>
 
     <!-- To add a project: copy one <a class="feature"> block, then change the link, image, title, text and chips. -->
     <div class="feature-grid">
+      <a class="feature" href="https://drkhairilidham.github.io/paly-autism-caregivers/">
+        <div class="thumb" style="background-image:url('assets/paly-autism.jpg')"></div>
+        <div class="body">
+          <h3>The work parents give up</h3>
+          <p>An open model of the productivity and health that parents of autistic children in Malaysia lose while caring, counted in productivity-adjusted and quality-adjusted life years, 2026 to 2055.</p>
+          <div class="meta"><span class="chip">Open model</span><span class="chip">PALY</span><span class="chip">Excel · Python · R</span></div>
+          <span class="go">See the model</span>
+        </div>
+      </a>
       <a class="feature" href="https://drkhairilidham.github.io/sabah-health-access/">
         <div class="thumb" style="background-image:url('assets/sabah.jpg')"></div>
         <div class="body">
@@ -369,7 +379,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
       <article>
         <h4>Autism caregiving burden</h4>
         <div class="role">Collaborator, 2026 to now</div>
-        <p>A population modelling study of the productivity and health burden of autism caregiving in Malaysia.</p>
+        <p>A population modelling study of the productivity and health burden of autism caregiving in Malaysia. <a href="https://drkhairilidham.github.io/paly-autism-caregivers/">See the model</a>.</p>
       </article>
     </div>
   </div>
